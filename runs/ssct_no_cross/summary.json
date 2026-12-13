@@ -1,0 +1,53 @@
+{
+  "args": {
+    "exp_name": "ssct_no_cross",
+    "model": "ssct_no_cross",
+    "loss_mode": "full",
+    "equiv_weight": 0.6,
+    "data_root": "./data/CAVE",
+    "out_root": "./runs",
+    "epochs": 25,
+    "batch_size": 48,
+    "stride": 48,
+    "lr": 0.0003,
+    "scheduler": "cosine",
+    "amp": true,
+    "seed": 42
+  },
+  "best": {
+    "psnr": 37.83478927612305,
+    "ssim": 0.9754968136548996,
+    "sam": 6.650201439857483,
+    "ergas": 1.5247191190719604,
+    "inf_ms": 64.89354372024536,
+    "best_epoch": 24,
+    "params_m": 0.81298,
+    "train_time_s": 293.9761528968811
+  },
+  "per_image": {
+    "jelly_beans_ms.mat": {
+      "psnr": 36.632896423339844,
+      "ssim": 0.9690338373184204,
+      "sam": 7.947582244873047,
+      "ergas": 1.4796572923660278
+    },
+    "oil_painting_ms.mat": {
+      "psnr": 37.839599609375,
+      "ssim": 0.9667482376098633,
+      "sam": 6.063765525817871,
+      "ergas": 1.361708164215088
+    },
+    "paints_ms.mat": {
+      "psnr": 35.61883544921875,
+      "ssim": 0.980434238910675,
+      "sam": 5.610970973968506,
+      "ergas": 1.2241331338882446
+    },
+    "photo_and_face_ms.mat": {
+      "psnr": 41.247825622558594,
+      "ssim": 0.9857709407806396,
+      "sam": 6.978487014770508,
+      "ergas": 2.0333778858184814
+    }
+  }
+}

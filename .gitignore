@@ -1,0 +1,12 @@
+# Large datasets, caches, checkpoints, and prediction arrays
+data/
+cache/
+outputs/
+runs/*/best.pth
+runs/*/val_preds.npz
+
+# Temporary / diagnostic scripts & Python cache
+__pycache__/
+*.pyc
+diag*.py
+paper/_edge_tmp*/
